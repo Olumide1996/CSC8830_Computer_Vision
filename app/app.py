@@ -1,3 +1,4 @@
+
 import streamlit as st
 from pathlib import Path
 
@@ -64,6 +65,19 @@ ASSIGNMENTS = [
         "icon": "M6",
         "status": "Live",
         "link_label": "Open Module 6",
+    },
+    {
+        "module": "Assignment 7",
+        "title": "Stereo Vision & 3D Room Measurement",
+        "description": (
+            "Calibrated stereo object-size estimation, uncalibrated "
+            "stereo derivation, and RGB-D room reconstruction using "
+            "multi-frame point clouds."
+        ),
+        "url": "https://csc8830-assignment7-olumide.streamlit.app",
+        "icon": "A7",
+        "status": "Live",
+        "link_label": "Open Assignment 7",
     },
     {
         "module": "Keynote 3",
